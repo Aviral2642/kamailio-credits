@@ -28,6 +28,7 @@ Please make the pull request to update the list of credits alphabetically.
 | Chris Anley      | chris-anley      | [NCC Group](https://nccgroup.com)                      | 2026  | Security      | Security analysis |
 | Christopher Heuer |                 |                                                        | 2026 | Security | Vulnerability research |
 | Copperfault      | Copperfault-Admin | Copperfault LLC                                       | 2026  | Security      | Security analysis |
+| Dartagnan Ossama | OssamaStar53     |                                                        | 2026  | Security      | Security analysis |
 | Finlay Moss      | fm0ss            |                                                        | 2026  | Security      | Security analysis |
 | Haruto Kimura    | HarutoKimura     | Stella                                                 | 2026  | Security      | Code analysis     |
 | Hsiu-Chi Tsai    | thc1006          | [National Yang Ming Chiao Tung University](https://www.nycu.edu.tw/nycu/en/index) | 2026  | Security      | Security analysis |
