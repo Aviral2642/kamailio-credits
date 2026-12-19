@@ -32,6 +32,7 @@ Please make the pull request to update the list of credits alphabetically.
 | Haruto Kimura    | HarutoKimura     | Stella                                                 | 2026  | Security      | Code analysis     |
 | Hsiu-Chi Tsai    | thc1006          | [National Yang Ming Chiao Tung University](https://www.nycu.edu.tw/nycu/en/index) | 2026  | Security      | Security analysis |
 | Hu Xinyao         | ZwCrazyThursday  |                                                        | 2026  | Security      | Security analysis |
+| Jiaxing Xu       | xingmuse         |                                                        | 2026  | Security      | Security analysis |
 | Kaixuan Li       | MarkLee131       | [Nanyang Technological University](https://www.ntu.edu.sg/) | 2026  | Security      | Code analysis     |
 | kta1kri          | kta1kri          |                                                        | 2026  | Security      | Security analysis |
 | LH-GWAN          | LH-GWAN          |                                                        | 2026  | Security      | Security analysis |
